@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@14 family-tree-portal --typescript --tailwind --app --src-dir --no-git --import-alias \"@/*\" --yes)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(DATABASE_URL=postgresql://dummy:dummy@localhost:5432/dummy JWT_SECRET=dummy-secret npm run build)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://localhost:3000/)",
+      "Read(//c/Users/ahijj/AppData/Local/Temp/claude/C--Users-ahijj-OneDrive-work-data-Claude-Family-Tree/2f1709a0-3818-4ca4-9678-1eb6e92aa57b/tasks/**)",
+      "Bash(docker --version)",
+      "Bash(pg_isready -h localhost -p 5432)",
+      "Bash(where psql *)",
+      "PowerShell(winget install -e --id PostgreSQL.PostgreSQL.16 --silent --accept-source-agreements --accept-package-agreements --override \"--mode unattended --unattendedmodeui none --superpassword `\"Family@admin@2026`\" --serverport 5432\" 2>&1)",
+      "Bash(tasklist)",
+      "Bash(PGPASSWORD='Family@admin@2026' \"/c/Program Files/PostgreSQL/16/bin/psql.exe\" -U postgres -h localhost -p 5432 -c \"CREATE DATABASE family_tree;\")",
+      "Read(//c/Users/ahijj/AppData/Local/Temp//**)",
+      "Bash(mkdir -p /c/Users/ahijj/PostgresData)",
+      "Bash(\"/c/Program Files/PostgreSQL/16/bin/initdb.exe\" -D \"C:/Users/ahijj/PostgresData\" -U postgres --pwfile=/tmp/pwfile.txt -E UTF8 --locale=C)",
+      "Bash(\"/c/Program Files/PostgreSQL/16/bin/pg_ctl.exe\" -D \"C:/Users/ahijj/PostgresData\" -l \"C:/Users/ahijj/PostgresData/server.log\" start)",
+      "Bash(PGPASSWORD='Family@admin@2026' \"/c/Program Files/PostgreSQL/16/bin/psql.exe\" -U postgres -h localhost -p 5432 -c \"SELECT version\\(\\);\")"
+    ]
+  }
+}
